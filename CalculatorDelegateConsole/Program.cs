@@ -13,10 +13,10 @@ class Program
         MathOperation subtract = Subtract;
         MathOperation multiply = Multiply;
 
-        Console.WriteLine("Подзадание 1:");
-        Console.WriteLine($"{a + b} = {add(a, b)}");
-        Console.WriteLine($"{a - b} = {subtract(a, b)}");
-        Console.WriteLine($"{a * b} = {multiply(a, b)}");
+        // Console.WriteLine("Подзадание 1:");
+        // Console.WriteLine($"{a + b} = {add(a, b)}");
+        // Console.WriteLine($"{a - b} = {subtract(a, b)}");
+        // Console.WriteLine($"{a * b} = {multiply(a, b)}");
         
         Console.WriteLine("Подзадание 2:");
         Console.WriteLine($"{a + b} = {Calculate(a, b, add)}");

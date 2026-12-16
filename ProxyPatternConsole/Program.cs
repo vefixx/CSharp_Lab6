@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
+        Console.WriteLine($"Подзадание 1");
         Cat cat = new Cat("Барсик");
         
         Console.WriteLine(cat);
@@ -13,7 +14,7 @@ class Program
         
         
         
-        
+        Console.WriteLine($"Подзадание 2");
         IMeowable cat1 = new MeowableCat("Кот1");
         IMeowable cat2 = new MeowableCat("Кот2");
         IMeowable cat3 = new MeowableCat("Кот3");
@@ -28,7 +29,7 @@ class Program
         
         
         
-        
+        Console.WriteLine($"Подзадание 3");
         MeowableCat trackedCat = new MeowableCat("Кот-прокси");
         MeowProxy proxy = new MeowProxy(trackedCat);
         

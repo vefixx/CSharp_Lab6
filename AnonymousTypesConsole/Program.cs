@@ -6,6 +6,7 @@ class Program
 {
     static void Main(string[] args)
     {
+        Console.WriteLine($"Подзадание 1");
         Book book = new Book("Книга №1", "Автор №1", 1999);
 
         var anonBook = new
@@ -18,7 +19,7 @@ class Program
         Console.WriteLine($"Автор: {anonBook.Author}");
         
         
-        
+        Console.WriteLine($"Подзадание 2");
         Random random = new Random();
         
         var coords = new[]

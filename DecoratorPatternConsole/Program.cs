@@ -4,8 +4,10 @@ class Program
 {
     static void Main(string[] args)
     {
+        Console.WriteLine($"Подзадание 1");
         Fraction fr1 = new Fraction(1, 2);
         Fraction fr2 = new Fraction(3, 4);
+        Fraction fr3 = new Fraction(3, 5);
         
         Console.WriteLine($"Сложение: {fr1} + {fr2} = {fr1 + fr2}");
         Console.WriteLine($"Вычитание: {fr1} - {fr2} = {fr1 - fr2}");
@@ -23,19 +25,23 @@ class Program
 
         Console.WriteLine($"Дробь / число: {fr1} / 2 = {fr1 / 2}");
         Console.WriteLine($"Число / дробь: 2 / {fr1} = {2 / fr1}");
+
+        var r = (fr1 + fr2) / fr3 - 5;
+        Console.WriteLine($"(fr1 + fr2) / fr3 - 5 = {r}");
         
         
         
-        
+        Console.WriteLine($"Подзадание 2 и 3");
         Fraction original = new Fraction(5, 7);
         Fraction clone = (Fraction)original.Clone();
         
         Console.WriteLine($"Оригинал: {original}");
         Console.WriteLine($"Клон: {clone}");
+        Console.WriteLine($"Одинаковы = {original.Equals(clone)}");
         
         
         
-        
+        Console.WriteLine($"Подзадание 4");
         IFraction cached = new CachedFraction(new Fraction(1, 2));
         
         Console.WriteLine($"Исходное значение: {cached.GetValue()}");
