@@ -1,10 +1,10 @@
-﻿namespace CalculatorDelegateConsole;
+namespace Lab6.CalculatorDelegate;
 
-public delegate int MathOperation(int a, int b);
-
-class Program
+public static class Calculator
 {
-    static void Main(string[] args)
+    private delegate int MathOperation(int a, int b);
+    
+    public static void InitTask()
     {
         int a = IoHelper.ReadInt("Введите первое целое число: ");
         int b = IoHelper.ReadInt("Введите второе целое число: ");
@@ -13,10 +13,10 @@ class Program
         MathOperation subtract = Subtract;
         MathOperation multiply = Multiply;
 
-        // Console.WriteLine("Подзадание 1:");
-        // Console.WriteLine($"{a + b} = {add(a, b)}");
-        // Console.WriteLine($"{a - b} = {subtract(a, b)}");
-        // Console.WriteLine($"{a * b} = {multiply(a, b)}");
+        Console.WriteLine("Подзадание 1:");
+        Console.WriteLine($"{a + b} = {add(a, b)}");
+        Console.WriteLine($"{a - b} = {subtract(a, b)}");
+        Console.WriteLine($"{a * b} = {multiply(a, b)}");
         
         Console.WriteLine("Подзадание 2:");
         Console.WriteLine($"{a + b} = {Calculate(a, b, add)}");

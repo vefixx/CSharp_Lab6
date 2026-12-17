@@ -1,8 +1,8 @@
 <Solution>
   <Project Path="AnonymousTypesConsole/AnonymousTypesConsole.csproj" />
-  <Project Path="CalculatorDelegateConsole/CalculatorDelegateConsole.csproj" />
   <Project Path="DecoratorPatternConsole/DecoratorPatternConsole.csproj" />
   <Project Path="ExtensionsMethodsConsole/ExtensionsMethodsConsole.csproj" />
   <Project Path="IoHelperLib/IoHelperLib.csproj" />
+  <Project Path="Lab6\Lab6.csproj" Type="Classic C#" />
   <Project Path="ProxyPatternConsole/ProxyPatternConsole.csproj" />
 </Solution>
