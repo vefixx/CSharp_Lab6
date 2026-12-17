@@ -1,5 +1,8 @@
 namespace Lab6.CalculatorDelegate;
 
+/// <summary>
+/// Решение задачи №1 - делегаты
+/// </summary>
 public static class Calculator
 {
     private delegate int MathOperation(int a, int b);

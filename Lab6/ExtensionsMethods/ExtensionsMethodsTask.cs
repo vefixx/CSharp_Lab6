@@ -1,5 +1,9 @@
 namespace Lab6.ExtensionsMethods;
 
+
+/// <summary>
+/// Решение задачи №2 - расширения
+/// </summary>
 public static class ExtensionsMethodsTask
 {
     public static void InitTask()

@@ -1,7 +1,7 @@
 ﻿namespace Lab6.DecoratorPattern;
 
 /// <summary>
-/// Представляет обыкновенную дробь.
+/// Представляет обыкновенную дробь
 /// </summary>
 public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
 {

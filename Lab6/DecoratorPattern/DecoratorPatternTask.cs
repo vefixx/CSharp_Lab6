@@ -1,5 +1,9 @@
 namespace Lab6.DecoratorPattern;
 
+
+/// <summary>
+/// Решение задачи №5 - дроби
+/// </summary>
 public class DecoratorPatternTask
 {
     public static void InitTask()

@@ -1,5 +1,9 @@
 ﻿namespace Lab6.DecoratorPattern;
 
+
+/// <summary>
+/// Класс-декоратор для дроби с кешированием
+/// </summary>
 public class CachedFraction : IFraction
 {
     /// <summary>

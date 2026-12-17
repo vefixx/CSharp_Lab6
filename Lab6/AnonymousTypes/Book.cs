@@ -1,5 +1,8 @@
 ﻿namespace Lab6.AnonymousTypes;
 
+/// <summary>
+/// Книга
+/// </summary>
 public class Book
 {
     /// <summary>

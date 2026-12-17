@@ -1,5 +1,9 @@
 ﻿namespace Lab6.ExtensionsMethods;
 
+
+/// <summary>
+/// Класс с методами-расширениями для коллекций
+/// </summary>
 public static class CollectionExtensions
 {
     /// <summary>

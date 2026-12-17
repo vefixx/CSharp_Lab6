@@ -1,5 +1,9 @@
 ﻿namespace Lab6.ProxyPattern;
 
+
+/// <summary>
+/// Кот
+/// </summary>
 public class Cat
 {
     /// <summary>

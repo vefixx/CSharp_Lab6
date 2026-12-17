@@ -1,5 +1,9 @@
 ﻿namespace Lab6.ExtensionsMethods;
 
+
+/// <summary>
+/// Класс с методами-расширениями для строк
+/// </summary>
 public static class StringExtensions
 {
     /// <summary>
@@ -20,6 +24,11 @@ public static class StringExtensions
         
         // 123321
         // 012345
+        
+        
+        // l = 3
+        // 121
+        // 012
         
         int halfLength = formattedStr.Length / 2; // 3
         for (int i = 0; i < halfLength; i++)

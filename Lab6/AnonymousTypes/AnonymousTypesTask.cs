@@ -1,5 +1,8 @@
 namespace Lab6.AnonymousTypes;
 
+/// <summary>
+/// Решение задачи №2 - анонимные типы
+/// </summary>
 public static class AnonymousTypesTask
 {
     public static void InitTask()

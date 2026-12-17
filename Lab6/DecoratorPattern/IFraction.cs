@@ -1,5 +1,9 @@
 ﻿namespace Lab6.DecoratorPattern;
 
+
+/// <summary>
+/// Интерфейс обыкновенное дроби
+/// </summary>
 public interface IFraction
 {
     /// <summary>

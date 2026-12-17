@@ -1,5 +1,9 @@
 namespace Lab6.ProxyPattern;
 
+
+/// <summary>
+/// Решение задачи №4
+/// </summary>
 public static class ProxyPatternTask
 {
     public static void InitTask()

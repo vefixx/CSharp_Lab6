@@ -1,5 +1,9 @@
 ﻿namespace Lab6.ProxyPattern;
 
+
+/// <summary>
+/// Мост между пользователем и мяукающим объектом
+/// </summary>
 public class MeowProxy : IMeowable
 {
     private readonly IMeowable _meowObject;

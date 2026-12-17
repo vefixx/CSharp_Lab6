@@ -1,5 +1,10 @@
 ﻿namespace Lab6.ProxyPattern;
 
+
+
+/// <summary>
+/// Мяукающий кот
+/// </summary>
 public class MeowableCat : IMeowable
 {
     /// <summary>

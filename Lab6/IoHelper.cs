@@ -1,5 +1,9 @@
 ﻿namespace Lab6;
 
+
+/// <summary>
+/// Класс-помощник ввода данных с клавиатуры
+/// </summary>
 public class IoHelper
 {
     /// <summary>
