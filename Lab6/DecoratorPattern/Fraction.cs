@@ -122,10 +122,7 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     {
         return new Fraction(_numerator, _denominator);
     }
-
-    // =========================
-    // ОПЕРАЦИИ С ДВУМЯ ДРОБЯМИ
-    // =========================
+    
 
     /// <summary>
     /// Складывает две дроби.
@@ -174,10 +171,6 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
             left._numerator * right._denominator,
             left._denominator * right._numerator);
     }
-
-    // =========================
-    // ОПЕРАЦИИ С ЦЕЛЫМИ ЧИСЛАМИ
-    // =========================
 
     /// <summary>
     /// Складывает дробь с целым числом.
