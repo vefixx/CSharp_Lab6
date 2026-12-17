@@ -1,4 +1,4 @@
-﻿namespace ExtensionsMethodsConsole;
+﻿namespace Lab6.ExtensionsMethods;
 
 public static class CollectionExtensions
 {

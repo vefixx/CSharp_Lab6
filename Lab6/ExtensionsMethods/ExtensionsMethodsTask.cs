@@ -1,10 +1,8 @@
-﻿using CalculatorDelegateConsole;
+namespace Lab6.ExtensionsMethods;
 
-namespace ExtensionsMethodsConsole;
-
-class Program
+public static class ExtensionsMethodsTask
 {
-    static void Main(string[] args)
+    public static void Init()
     {
         // А роза упала на лапу Азора
         
