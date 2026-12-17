@@ -1,4 +1,4 @@
-﻿namespace AnonymousTypesConsole;
+﻿namespace Lab6.AnonymousTypes;
 
 public class Book
 {

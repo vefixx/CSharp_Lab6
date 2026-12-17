@@ -1,6 +1,6 @@
-﻿namespace CatConsole;
+﻿namespace Lab6.ProxyPattern;
 
-public class Cat
+public class MeowableCat : IMeowable
 {
     /// <summary>
     /// Имя кота
@@ -11,7 +11,7 @@ public class Cat
     /// Создаёт нового кота с указанным именем
     /// </summary>
     /// <param name="name">Имя кота.</param>
-    public Cat(string name)
+    public MeowableCat(string name)
     {
         Name = name;
     }

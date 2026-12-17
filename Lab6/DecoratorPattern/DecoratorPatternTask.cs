@@ -1,8 +1,8 @@
-﻿namespace DecoratorPatternConsole;
+namespace Lab6.DecoratorPattern;
 
-class Program
+public class DecoratorPatternTask
 {
-    static void Main(string[] args)
+    public static void InitTask()
     {
         Console.WriteLine($"Подзадание 1");
         Fraction fr1 = new Fraction(1, 2);

@@ -1,10 +1,8 @@
-﻿using System.Globalization;
+namespace Lab6.AnonymousTypes;
 
-namespace AnonymousTypesConsole;
-
-class Program
+public static class AnonymousTypesTask
 {
-    static void Main(string[] args)
+    public static void InitTask()
     {
         Console.WriteLine($"Подзадание 1");
         Book book = new Book("Книга №1", "Автор №1", 1999);

@@ -1,4 +1,4 @@
-﻿namespace DecoratorPatternConsole;
+﻿namespace Lab6.DecoratorPattern;
 
 /// <summary>
 /// Представляет обыкновенную дробь.

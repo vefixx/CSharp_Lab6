@@ -1,8 +1,8 @@
-﻿namespace CatConsole;
+namespace Lab6.ProxyPattern;
 
-class Program
+public static class ProxyPatternTask
 {
-    static void Main(string[] args)
+    public static void InitTask()
     {
         Console.WriteLine($"Подзадание 1");
         Cat cat = new Cat("Барсик");

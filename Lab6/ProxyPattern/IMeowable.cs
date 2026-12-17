@@ -1,4 +1,4 @@
-﻿namespace CatConsole;
+﻿namespace Lab6.ProxyPattern;
 
 public interface IMeowable
 {
