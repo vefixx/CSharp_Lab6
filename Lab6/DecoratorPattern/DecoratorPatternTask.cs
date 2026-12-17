@@ -5,9 +5,23 @@ public class DecoratorPatternTask
     public static void InitTask()
     {
         Console.WriteLine($"Подзадание 1");
-        Fraction fr1 = new Fraction(1, 2);
-        Fraction fr2 = new Fraction(3, 4);
-        Fraction fr3 = new Fraction(3, 5);
+
+        Fraction fr1;
+        Fraction fr2;
+        Fraction fr3;
+
+
+        try
+        {
+            fr1 = new Fraction(1, 2);
+            fr2 = new Fraction(3, 4);
+            fr3 = new Fraction(3, 5);
+        }
+        catch (DivideByZeroException e)
+        {
+            Console.WriteLine("Нельзя создать дробь, где знаменатель = 0");
+            return;
+        }
         
         Console.WriteLine($"Сложение: {fr1} + {fr2} = {fr1 + fr2}");
         Console.WriteLine($"Вычитание: {fr1} - {fr2} = {fr1 - fr2}");
@@ -51,7 +65,15 @@ public class DecoratorPatternTask
         cached.SetNumerator(3);
         Console.WriteLine($"Повторное получение после изменения числителя: {cached.GetValue()}");
         
-        cached.SetDenominator(3);
+        try
+        {
+            cached.SetDenominator(3);
+        }
+        catch (DivideByZeroException e)
+        {
+            Console.WriteLine("Нельзя создать дробь, где знаменатель = 0");
+            return;
+        }
         Console.WriteLine($"Повторное получение после изменения знаменателя: {cached.GetValue()}");
     }
 }

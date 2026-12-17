@@ -4,6 +4,6 @@ public class Dog : IMeowable
 {
     public void Meow()
     {
-        Console.WriteLine($"собака мяу");
+        Console.WriteLine($"собака гав");
     }
 }

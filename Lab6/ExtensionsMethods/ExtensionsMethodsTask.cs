@@ -2,7 +2,7 @@ namespace Lab6.ExtensionsMethods;
 
 public static class ExtensionsMethodsTask
 {
-    public static void Init()
+    public static void InitTask()
     {
         // А роза упала на лапу Азора
         

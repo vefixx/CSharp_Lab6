@@ -8,16 +8,6 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     private int _numerator;
     private int _denominator;
 
-    // /// <summary>
-    // /// Возвращает числитель дроби.
-    // /// </summary>
-    // public int Numerator => _numerator;
-    //
-    // /// <summary>
-    // /// Возвращает знаменатель дроби.
-    // /// </summary>
-    // public int Denominator => _denominator;
-
     /// <summary>
     /// Создаёт дробь с заданными числителем и знаменателем.
     /// При отрицательном знаменателе переносит знак в числитель.
@@ -31,8 +21,7 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     {
         if (denominator == 0)
         {
-            throw new DivideByZeroException(
-                "Знаменатель дроби не может быть равен нулю.");
+            throw new DivideByZeroException("Знаменатель дроби не может быть равен нулю.");
         }
 
         if (denominator < 0)
